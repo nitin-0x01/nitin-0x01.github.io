@@ -4,63 +4,7 @@ import { Camera, X } from 'lucide-react';
 import { GalleryImage } from '../types';
 
 const LOCAL_GALLERY: GalleryImage[] = [
-  {
-    id: 'nitin-diwali',
-    title: 'Nitin Kumar Mandal celebrating Diwali',
-    imageUrl: '/nitin-kumar-mandal-diwali.jpg',
-    category: 'Diwali',
-    date: 'Diwali',
-    caption: 'Nitin Kumar Mandal celebrating Diwali.',
-  },
-  {
-    id: 'nitin-family',
-    title: 'Nitin Kumar Mandal with family',
-    imageUrl: '/nitin-kumar-mandal-family.jpg',
-    category: 'Family',
-    date: 'Family',
-    caption: 'Nitin Kumar Mandal with his family.',
-  },
-  {
-    id: 'nitin-fort',
-    title: 'Nitin Kumar Mandal at a fort',
-    imageUrl: '/nitin-kumar-mandal-fort.jpg',
-    category: 'Travel',
-    date: 'Travel',
-    caption: 'Nitin Kumar Mandal during a travel visit.',
-  },
-  {
-    id: 'nitin-friends',
-    title: 'Nitin Kumar Mandal with friends',
-    imageUrl: '/nitin-kumar-mandal-friends.jpg',
-    category: 'Friends',
-    date: 'Memories',
-    caption: 'Nitin Kumar Mandal with friends.',
-  },
-  {
-    id: 'nitin-lonavala',
-    title: 'Nitin Kumar Mandal in Lonavala',
-    imageUrl: '/nitin-kumar-mandal-lonavala.jpg',
-    category: 'Lonavala',
-    date: 'Travel',
-    caption: 'Nitin Kumar Mandal in Lonavala, Maharashtra.',
-  },
-  {
-    id: 'nitin-pose',
-    title: 'Nitin Kumar Mandal portrait',
-    imageUrl: '/nitin-kumar-mandal-pose.jpg',
-    category: 'Portrait',
-    date: 'Profile',
-    caption: 'Portrait of Nitin Kumar Mandal.',
-  },
-  {
-    id: 'nitin-pune',
-    title: 'Nitin Kumar Mandal in Pune',
-    imageUrl: '/nitin-kumar-mandal-pune.jpg',
-    category: 'Pune',
-    date: 'Pune',
-    caption: 'Nitin Kumar Mandal in Pune, Maharashtra.',
-  },
-];
+
 
 export const Gallery: React.FC = () => {
   const [activeImage, setActiveImage] = useState<GalleryImage | null>(null);
